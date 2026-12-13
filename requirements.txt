@@ -1,7 +1,5 @@
-google-play-scraper
+google-play-scraper==1.4.0
 pandas
-numpy
-scikit-learn
 matplotlib
-seaborn
+langdetect
 jupyter
